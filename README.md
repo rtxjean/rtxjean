@@ -1,11 +1,5 @@
 <p align="center">
-  <img src="https://imgur.com/RhZKWWV" alt="RtxJean" width="100%" />
-</p>
-
-<h1 align="center">RtxJean</h1>
-
-<p align="center">
-  <sub>Minecraft Developer &nbsp;·&nbsp; Software Developer</sub>
+  <img src="./assets/banner.png" alt="RtxJean" width="100%" />
 </p>
 
 <br>
