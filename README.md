@@ -1,31 +1,41 @@
-<h1 align="center">RtxJean</h1>
+<div align="center">
 
-<p align="center">
-  <sub>Minecraft Developer &nbsp;·&nbsp; Software Developer</sub>
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=34&pause=100000&color=4FC3F7&center=true&vCenter=true&width=420&height=60&lines=RtxJean" alt="RtxJean" />
+
+<sub>MINECRAFT DEVELOPER &nbsp;/&nbsp; SOFTWARE DEVELOPER</sub>
+
+<br><br>
+
+<img src="https://img.shields.io/badge/-&nbsp;-4FC3F7?style=flat-square&labelColor=4FC3F7" width="40" height="3" />
+
+<br><br>
+
+<i>Building scalable solutions and high-performance systems.</i>
+
+<br><br>
+
+<table>
+  <tr>
+    <td align="center" width="200"><sub><b>FOCUS</b></sub></td>
+    <td align="center" width="200"><sub><b>STACK</b></sub></td>
+    <td align="center" width="200"><sub><b>TOOLS</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Minecraft plugins<br>Paper API<br>Performance</sub></td>
+    <td align="center"><sub>Java<br>Kotlin<br>PHP · JS · Python</sub></td>
+    <td align="center"><sub>IntelliJ IDEA<br>VS Code<br>Git</sub></td>
+  </tr>
+</table>
 
 <br>
 
-<p align="center">
-  Building scalable solutions and high-performance systems.<br>
-  <sub>Java &nbsp;·&nbsp; Paper API &nbsp;·&nbsp; Clean code</sub>
-</p>
+<a href="https://rtxjean.site"><img src="https://img.shields.io/badge/WEBSITE-0D1117?style=for-the-badge&logo=googlechrome&logoColor=4FC3F7" /></a>
+<a href="https://discord.gg/SywvBvwgw"><img src="https://img.shields.io/badge/DISCORD-0D1117?style=for-the-badge&logo=discord&logoColor=4FC3F7" /></a>
+<a href="https://www.instagram.com/rtxjeandev"><img src="https://img.shields.io/badge/INSTAGRAM-0D1117?style=for-the-badge&logo=instagram&logoColor=4FC3F7" /></a>
+<a href="https://www.youtube.com/@rtxjean"><img src="https://img.shields.io/badge/YOUTUBE-0D1117?style=for-the-badge&logo=youtube&logoColor=4FC3F7" /></a>
 
-<br>
+<br><br>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-</p>
+<sub>© RtxJean &nbsp;·&nbsp; made with Java & coffee</sub>
 
-<br>
-
-<p align="center">
-  <a href="https://rtxjean.site">Website</a> &nbsp;·&nbsp;
-  <a href="https://discord.gg/SywvBvwgw">Discord</a> &nbsp;·&nbsp;
-  <a href="https://www.instagram.com/rtxjeandev">Instagram</a> &nbsp;·&nbsp;
-  <a href="https://www.youtube.com/@rtxjean">YouTube</a>
-</p>
+</div>
